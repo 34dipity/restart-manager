@@ -51,9 +51,9 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
       - run: python -m pip install "reuse[charset-normalizer]==6.2.0"
-      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
+      - uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
         with:
-          tool: typos-cli@1.48.0
+          tool: typos-cli@1.53.0
       - run: python -m reuse lint
       - run: typos
 
@@ -173,7 +173,7 @@ jobs:
           persist-credentials: false
       - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
         with:
-          toolchain: nightly-2026-12-03
+          toolchain: nightly-2026-12-10
           components: miri
       - run: cargo miri setup
       - run: cargo miri test --package restart-manager --lib --no-default-features --locked
@@ -241,7 +241,7 @@ jobs:
           persist-credentials: false
       - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
         with:
-          toolchain: nightly-2026-12-03
+          toolchain: nightly-2026-12-10
       - id: package
         name: Read package metadata
         shell: pwsh
