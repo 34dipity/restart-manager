@@ -26,6 +26,12 @@ fn main() -> Result<(), restart_manager::Error> {
 
 [Read the documentation](docs/README.md).
 
+## Contact
+
+Report bugs and request features in [GitHub Issues](https://github.com/P4suta/restart-manager/issues).
+For general questions, private inquiries, or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
+Follow the [security policy](https://github.com/P4suta/restart-manager/blob/main/SECURITY.md) to report a vulnerability.
+
 ## License
 
 Licensed under either of the [Apache License, Version 2.0](LICENSE-APACHE) or the [Massachusetts Institute of Technology (MIT) license](LICENSE-MIT), at your option.
