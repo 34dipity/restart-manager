@@ -49,13 +49,14 @@ Download the three release assets, then run:
 ```console
 sha256sum -c restart-manager-<version>.crate.sha256
 gh attestation verify restart-manager-<version>.crate \
-  --repo P4suta/restart-manager
+  --repo 34dipity/restart-manager
 gh attestation verify restart-manager-<version>.crate \
-  --repo P4suta/restart-manager \
+  --repo 34dipity/restart-manager \
   --predicate-type https://spdx.dev/Document/v2.3
 cargo add restart-manager@=<version>
 ```
 
+Version 0.1.0 carries the former account name, so verify it with `--repo P4suta/restart-manager`.
 The first attestation command verifies SLSA build provenance; the second verifies the SPDX SBOM predicate.
 GitHub documents both forms in its [artifact-attestation guide][github-attestations].
 
