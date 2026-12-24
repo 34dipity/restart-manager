@@ -68,9 +68,13 @@ gh attestation download restart-manager-0.1.0.crate \
 gh attestation verify restart-manager-0.1.0.crate \
   --repo P4suta/restart-manager \
   --bundle <bundle>.jsonl
+gh attestation verify restart-manager-0.1.0.crate \
+  --repo P4suta/restart-manager \
+  --bundle <bundle>.jsonl \
+  --predicate-type https://spdx.dev/Document/v2.3
 ```
 
-The first command prints the name of the bundle.
+The first command prints the name of the bundle, which holds both attestations.
 
 [cargo-publish]: https://doc.rust-lang.org/cargo/reference/publishing.html
 [github-attestations]: https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations
