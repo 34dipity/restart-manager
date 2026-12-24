@@ -1,6 +1,6 @@
 # restart-manager
 
-[![CI](https://github.com/P4suta/restart-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/P4suta/restart-manager/actions/workflows/ci.yml) [![CodeQL](https://github.com/P4suta/restart-manager/actions/workflows/codeql.yml/badge.svg)](https://github.com/P4suta/restart-manager/actions/workflows/codeql.yml)
+[![CI](https://github.com/34dipity/restart-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/34dipity/restart-manager/actions/workflows/ci.yml) [![CodeQL](https://github.com/34dipity/restart-manager/actions/workflows/codeql.yml/badge.svg)](https://github.com/34dipity/restart-manager/actions/workflows/codeql.yml)
 
 Safe, human-friendly Restart Manager workflows for Rust applications that need to find, stop, and restart the Windows processes locking their files.
 

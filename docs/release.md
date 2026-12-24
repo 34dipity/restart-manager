@@ -49,15 +49,28 @@ Download the three release assets, then run:
 ```console
 sha256sum -c restart-manager-<version>.crate.sha256
 gh attestation verify restart-manager-<version>.crate \
-  --repo P4suta/restart-manager
+  --repo 34dipity/restart-manager
 gh attestation verify restart-manager-<version>.crate \
-  --repo P4suta/restart-manager \
+  --repo 34dipity/restart-manager \
   --predicate-type https://spdx.dev/Document/v2.3
 cargo add restart-manager@=<version>
 ```
 
 The first attestation command verifies SLSA build provenance; the second verifies the SPDX SBOM predicate.
 GitHub documents both forms in its [artifact-attestation guide][github-attestations].
+
+The attestations of version 0.1.0 record the former account name.
+Download their bundle from the current repository, and verify it with the recorded name:
+
+```console
+gh attestation download restart-manager-0.1.0.crate \
+  --repo 34dipity/restart-manager
+gh attestation verify restart-manager-0.1.0.crate \
+  --repo P4suta/restart-manager \
+  --bundle <bundle>.jsonl
+```
+
+The first command prints the name of the bundle.
 
 [cargo-publish]: https://doc.rust-lang.org/cargo/reference/publishing.html
 [github-attestations]: https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations
